@@ -1,0 +1,11 @@
+# Ignorar carpetas generadas por editores
+.vscode/
+.idea/
+
+# Ignorar archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# En caso de que se use npm a futuro
+node_modules/
+package-lock.json
